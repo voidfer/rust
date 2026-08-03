@@ -1,0 +1,8 @@
+   0.509236504s  INFO prepare_target{force=false package_id=rust v0.1.0 (/home/void/Personal/rust/rust) target="rust"}: cargo::core::compiler::fingerprint: stale: changed env "CLIPPY_ARGS"
+   0.509294969s  INFO prepare_target{force=false package_id=rust v0.1.0 (/home/void/Personal/rust/rust) target="rust"}: cargo::core::compiler::fingerprint:        Some("") != Some("--no-deps__CLIPPY_HACKERY__")
+   0.509470091s  INFO prepare_target{force=false package_id=rust v0.1.0 (/home/void/Personal/rust/rust) target="rust"}: cargo::core::compiler::fingerprint: fingerprint dirty for rust v0.1.0 (/home/void/Personal/rust/rust)/Check { test: false }/TargetInner { name: "rust", doc: true, ..: with_path("/home/void/Personal/rust/rust/src/main.rs", Edition2024) }
+   0.509511756s  INFO prepare_target{force=false package_id=rust v0.1.0 (/home/void/Personal/rust/rust) target="rust"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleItem(ChangedEnv { var: "CLIPPY_ARGS", previous: Some(""), current: Some("--no-deps__CLIPPY_HACKERY__") }))
+   0.548022146s  INFO prepare_target{force=false package_id=rust v0.1.0 (/home/void/Personal/rust/rust) target="rust"}: cargo::core::compiler::fingerprint: fingerprint dirty for rust v0.1.0 (/home/void/Personal/rust/rust)/Check { test: true }/TargetInner { name: "rust", doc: true, ..: with_path("/home/void/Personal/rust/rust/src/main.rs", Edition2024) }
+   0.548093050s  INFO prepare_target{force=false package_id=rust v0.1.0 (/home/void/Personal/rust/rust) target="rust"}: cargo::core::compiler::fingerprint:     dirty: NothingObvious
+    Checking rust v0.1.0 (/home/void/Personal/rust/rust)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 2.82s

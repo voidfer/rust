@@ -1,0 +1,5 @@
+/home/void/Personal/rust/rust/target/debug/deps/rust-86c975609d044a12.d: src/main.rs
+
+/home/void/Personal/rust/rust/target/debug/deps/rust-86c975609d044a12: src/main.rs
+
+src/main.rs:
