@@ -1,1 +1,3 @@
-# rust
+- **RUST**
+  - Guessing game
+
